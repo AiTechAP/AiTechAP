@@ -1,4 +1,8 @@
-## Hi there 👋
+欢迎关注同名公众号: **AI技术应用实践**
+
+我们致力于AI技术应用落地实践
+
+我们将持续分享AI算法、AI开发、AI应用、AI实践等相关内容
 
 <!--
 **AiTechAP/AiTechAP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
